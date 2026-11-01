@@ -1,0 +1,9 @@
+{
+  "name": "readmaster-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "리드마스터 영어학원 (Read Master) 공식 브랜드 웹사이트 — 읽는 힘이, 배우는 힘이 됩니다.",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
